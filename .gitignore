@@ -1,0 +1,38 @@
+# Competition data & restricted materials (NEVER commit)
+dataset/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs, traces & generated submission artifacts
+log.txt
+agent-trace/
+submission-stage/
+*.zip
+output.csv
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
